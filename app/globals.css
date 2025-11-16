@@ -19,8 +19,37 @@
   }
 }
 
+.goog-te-gadget {
+  height: 30px;
+}
+.goog-te-gadget-icon {
+  display: none;
+}
+.goog-te-gadget-simple {
+  width: 120px;
+  height: 30px;
+  border-radius: 5px;
+}
+.geist_a71539c9-module__T19VSG__variable {
+  position: relative;
+  top: 0px !important;
+}
+ .VIpgJd-ZVi9od-ORHb-OEVmcd {
+  display: none;
+ }
+ .VIpgJd-ZVi9od-ORHb {
+  display: none;
+ }
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.VIpgJd-ZVi9od-xl07Ob-lTBxed span:nth-of-type(2) {
+   display: none !important
+}
+.VIpgJd-ZVi9od-xl07Ob-lTBxed span:last-of-type {
+   display: none !important
 }
